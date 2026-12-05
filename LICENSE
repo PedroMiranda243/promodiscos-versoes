@@ -1,0 +1,28 @@
+Licença de uso pessoal do PromoDiscos
+
+Copyright (c) 2026 PedroMiranda243
+
+O código-fonte e o histórico do PromoDiscos são privados. Esta licença vale para as versões publicadas em
+https://github.com/PedroMiranda243/promodiscos-versoes e para as cópias delas.
+
+Você pode, de graça:
+- baixar, instalar e usar o PromoDiscos nos seus computadores, para uso pessoal e não comercial;
+- ajustar o código para o seu próprio uso.
+
+Você não pode, sem autorização por escrito do autor:
+- redistribuir o PromoDiscos, no todo ou em parte, modificado ou não. Para outra pessoa usar, mande o
+  link das versões;
+- vender, alugar ou cobrar pelo PromoDiscos, nem oferecê-lo como serviço a outras pessoas;
+- tirar ou mudar este aviso de licença.
+
+O PromoDiscos é fornecido "como está", sem garantia de qualquer tipo. Preços, cupons e estoques vêm das
+lojas e podem estar errados ou desatualizados: confira na loja antes de comprar. O autor não responde
+por danos, por avisos perdidos ou errados, nem por compras feitas a partir deles.
+
+Cada versão vale com a licença que veio nela.
+
+As bibliotecas de terceiros incluídas em promodiscos/web/static/vendor/ (htmx, Chart.js e
+chartjs-adapter-date-fns, com o date-fns) e a fonte Atkinson Hyperlegible Next, em
+promodiscos/web/static/vendor/fonts/, não são cobertas por esta licença: seguem as suas próprias
+(Zero-Clause BSD, MIT e SIL Open Font License 1.1), reproduzidas em
+promodiscos/web/static/vendor/LICENCAS.txt.
