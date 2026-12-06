@@ -42,12 +42,17 @@ Para usar uma opção, rode o instalador assim (o exemplo liga o início com o W
    próprio bot, e o token fica guardado no Gerenciador de Credenciais do Windows.
 2. **Minha lista:** busque o artista ou o disco e escolha o resultado. O app avisa quando o preço valer a pena.
 3. **Coleção:** os discos que você já tem nunca geram aviso.
+4. **Discogs (opcional):** para o preço do Marketplace do Discogs e a cor das edições, gere o token pessoal em
+   discogs.com/settings/developers e cole em Configurações → Integrações.
 
 O app só funciona com o PC ligado, e lê as lojas devagar, uma página a cada poucos segundos, para não ser bloqueado.
 
 ## Atualizações
 
-Quando sai uma versão nova, o painel mostra **"Versão nova disponível"**, com o que mudou e um botão **Atualizar**.
+O app procura uma versão nova uma vez por dia. Quando acha, avisa no Windows e no topo do painel, com o que mudou e
+o botão **Atualizar**. Com o clique, ele fecha, troca a versão e abre de novo sozinho, em menos de um minuto. Se
+algo der errado, ele volta para a versão anterior e conta o motivo em Configurações → Atualizações.
+
 A sua lista, a coleção e as configurações continuam como estão. O que mudou em cada versão está nas notas de cada
 uma, na [página de versões](https://github.com/PedroMiranda243/promodiscos-versoes/releases), e no `CHANGELOG.md` que
 vem no pacote.
