@@ -64,8 +64,8 @@ vem no pacote.
 ```
 
 Isso fecha o app e tira os atalhos, o início com o Windows e a pasta do programa. A sua lista, a coleção e o
-histórico ficam em `%LOCALAPPDATA%\PromoDiscos`: apague essa pasta se não quiser guardá-los. O Python continua
-instalado.
+histórico ficam em `%LOCALAPPDATA%\PromoDiscos`, e as cópias de segurança, em `PromoDiscos-copias`, na sua pasta de
+usuário: apague as duas se não quiser guardá-los. O Python continua instalado.
 
 ## Licença
 
