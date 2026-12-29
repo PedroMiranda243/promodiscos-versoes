@@ -39,7 +39,8 @@ Para usar uma opção, rode o instalador assim (o exemplo liga o início com o W
 ## Primeiros passos
 
 1. **Telegram:** em Configurações → Telegram, crie o seu bot no @BotFather, cole o token e pareie. Cada pessoa usa o
-   próprio bot, e o token fica guardado no Gerenciador de Credenciais do Windows.
+   próprio bot, e o token fica guardado no Gerenciador de Credenciais do Windows. Ao parear, o bot mostra como funciona em
+   4 passos; para rever, toque em ❓ Ajuda.
 2. **Minha lista:** busque o artista ou o disco e escolha o resultado. O app avisa quando o preço valer a pena.
 3. **Coleção:** os discos que você já tem nunca geram aviso.
 4. **Discogs (opcional):** para o preço do Marketplace do Discogs e a cor das edições, gere o token pessoal em
